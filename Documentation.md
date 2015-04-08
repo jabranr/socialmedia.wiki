@@ -1,5 +1,3 @@
-# Documentation
-
 `socialmedia` is a small framework/wrapper that makes is easy to use the JavaScript based Software Development Kits(SDKs) for various social media services. It provides easy to use setup and additional helper methods built around SDKs' native methods. At the moment, `socialmedia` supports following social media services:
 
 * **Facebook**
