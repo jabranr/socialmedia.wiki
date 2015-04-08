@@ -1,4 +1,3 @@
-1. Home
-1. Installation
-1. Setup
-1. API
+1. [Installation](#Installation)
+1. [Setup](#Setup)
+1. [API](#API)
