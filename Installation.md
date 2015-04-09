@@ -1,4 +1,4 @@
-There are various ways to download/install `socialmedia` and use in the project.
+There are various ways to download/install `socialmedia` to use in a project.
 
 ## Manual installation
 If you fancy a straight forward download and use then head to our <kbd>Releases</kbd> page and download the latest or required version.
