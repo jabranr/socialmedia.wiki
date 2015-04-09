@@ -29,7 +29,7 @@ bower install socialmedia#1.7.5
 ```
 
 ## Content Delivery Network (CDN)
-`socialmedia` is also available from awesome open-source CDN called [jsDelivr](http://jsdelivr.com). It also comes with SSL support by default. You can directly include the latest `socialmedia` such as:
+`socialmedia` is also available from [jsDelivr](http://jsdelivr.com)—an awesome open-source CDN. It also comes with SSL support by default. You can directly include the latest `socialmedia` such as:
 ``` html
 <script
 	src="//cdn.jsdelivr.net/socialmedia/latest/socialmedia.min.js"
