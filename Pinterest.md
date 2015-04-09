@@ -15,7 +15,7 @@ new Socialmedia.Pinterest();
 ## API
 `socialmedia` exposes following API for Pinterest platform:
 
-<a href="#pinit" name="pinit">#</a> pintrest.**Pinit({...})**
+<a href="#pinit" name="pinit">#</a> pintrest.**Pinit**({...})
 ``` javascript
 /**
  * Pin a link to Pinterest boards
