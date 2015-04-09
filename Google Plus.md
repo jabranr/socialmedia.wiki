@@ -29,7 +29,6 @@ gplus.Share(Object options);
 
 The `options` object accepts following parameters:
 ``` javascript
-
 /**
  * Absolute URL to share
  *
