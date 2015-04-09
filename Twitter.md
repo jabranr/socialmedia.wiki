@@ -73,7 +73,7 @@ link: ''
 <a href="#follow" name="follow">#</a> twitter.**Follow**(...)
 ``` javascript
 /**
- * Post a tweet
+ * Follow another Twitter user
  *
  * @param String screen_name to follow
  * @return Void
