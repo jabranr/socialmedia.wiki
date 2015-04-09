@@ -220,4 +220,8 @@ facebook.setSize({
 });
 ```
 
+### References:
+1. [Read more about frictionlessRequests](https://developers.facebook.com/docs/games/requests/v2.0#frictionless-requests)
+2. [Facebook JavaScript SDK](https://developers.facebook.com/docs/javascript/)
+
 > Next: [[Twitter]]

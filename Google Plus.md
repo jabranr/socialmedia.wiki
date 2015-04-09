@@ -15,5 +15,15 @@ new Socialmedia.GooglePlus();
 ## API
 `socialmedia` exposes following API for Google Plus platform:
 
+**Share to Google+**
+``` javascript
+gplus.Share({
+	String link,
+	String lang
+});
+```
+
+### References:
+1. [Google+ JavaScript SDK](https://developers.google.com/+/web/share/)
 
 > Next: [[Pinterest]]
