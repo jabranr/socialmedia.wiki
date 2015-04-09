@@ -1,16 +1,14 @@
 Making the `socialmedia` setup most convenient is one of the core part of it's development. It is quick and straight forward to setup and running `socialmedia` in a project.
-
 ### Add `socialmedia` to a web project
-
 ```html
-<script src="path/to/socialmedia.js" type="text/javascript"></script>
+<script
+	src="//cdn.jsdelivr.net/socialmedia/latest/socialmedia.min.js"
+	type="text/javascript">
+</script>
 ```
-
 ### Initialize required service(s)
-
 ``` html
 <script>
-
 	var facebook, twitter, gplus, pinterest;
 
 	// Facebook *
@@ -26,11 +24,7 @@ Making the `socialmedia` setup most convenient is one of the core part of it's d
 
 	// Pinterest
 	pinterest = new Socialmedia.Pinterest();
-
 </script>
 ```
-
-\* Facebook setup requires [Facebook APP](https://developers.facebook.com) ID.
-
+<small>\* Facebook setup requires [Facebook APP](https://developers.facebook.com) ID.</small>
 > Next: [[API Reference]]
-
