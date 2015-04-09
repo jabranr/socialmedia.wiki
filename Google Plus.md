@@ -23,7 +23,7 @@ gplus.Share({
 });
 ```
 
-### References:
+## References:
 1. [Google+ JavaScript SDK](https://developers.google.com/+/web/share/)
 
 > Next: [[Pinterest]]

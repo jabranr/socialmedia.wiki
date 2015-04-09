@@ -50,7 +50,7 @@ twitter.Mention({
 });
 ```
 
-### References:
+## References:
 1. [Twitter JavaScript SDK](https://about.twitter.com/resources/buttons)
 
 > Next: [[Google Plus]]
