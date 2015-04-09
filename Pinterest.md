@@ -15,7 +15,7 @@ new Socialmedia.Pinterest();
 ## API
 `socialmedia` exposes following API for Pinterest platform:
 
-<a href="#pinit" name="pinit">#</a> pintrest.**Pinit(Object options)**
+<a href="#pinit" name="pinit">#</a> pintrest.**Pinit({...})**
 ``` javascript
 /**
  * Pin a link to Pinterest boards
@@ -24,7 +24,7 @@ new Socialmedia.Pinterest();
  * @return Void
  */
 
-pinterest.Pinit({...});
+pinterest.Pinit(Object options);
 ```
 
 The `options` object is made of following parameters:
