@@ -114,35 +114,72 @@ callback: function(response) {}
 ## API
 `socialmedia` exposes following API for Facebook platform:
 
-**Add a friend on Facebook.**
+<a href="#addfriend" name="addfriend">#</a> facebook.**AddFriend**({...})
 ``` javascript
-facebook.AddFriend({
-	String id,
-	Function callback
-});
+/**
+ * Send a Facebook user friend request
+ *
+ * @param Object options
+ * @return Void
+ */
 
-// callback response returns true or false
+facebook.AddFriend(Object options);
 ```
 
-**Add the app to Facebook page.**
+The `options` object accepts following parameters:
 ``` javascript
+/**
+ * ID or username of Facebook user
+ *
+ * @type: String
+ * @default: NULL
+ */
+id: ''
+
+/**
+ * Hashtag to include in tweet
+ *
+ * @type: Function
+ * @param: Object Graph API response
+ * @default: Function
+ * @return: Mix|Object|Boolean
+ */
+callback: function(response) {}
+```
+
+<a href="#addtopage" name="addtopage">#</a> facebook.**AddToPage**()
+``` javascript
+/**
+ * Add current app to a
+ * Facebook page as Tab app.
+ *
+ * @return Void
+ */
+
 facebook.AddToPage();
 ```
 
-**Invite friends to the app/web page.**
+<a href="#invite" name="invite">#</a> facebook.**Invite**({...})
 ``` javascript
-facebook.Invite({
-	String title,
-	String message,
-	Array to,
-	Array exclude_ids,
-	Int max_recipients,
-	Object data,
-	Function callback
-});
+/**
+ * Invite friends to the app by using
+ * apprequest dialog
+ *
+ * @param Object options
+ * @return Void
+ */
 
-// callback response contains successful request data
+facebook.Invite(Object options);
 ```
+
+String title,
+String message,
+Array to,
+Array exclude_ids,
+Int max_recipients,
+Object data,
+Function callback
+
 
 **Pay with Facebook.**
 ``` javascript
@@ -223,5 +260,6 @@ facebook.setSize({
 ## References:
 1. [Read more about frictionlessRequests](https://developers.facebook.com/docs/games/requests/v2.0#frictionless-requests)
 2. [Facebook JavaScript SDK](https://developers.facebook.com/docs/javascript/)
+3. [Facebook SDK FB.ui](https://developers.facebook.com/docs/javascript/reference/FB.ui/)
 
 > Next: [[Twitter]]
