@@ -1,2 +1,9 @@
+`socialmedia` supports following social media platforms. See each of them for detailed setup and their API reference.
 
-> Next: [[Contribute]] :+1:
+* [[Facebook]]
+* [[Twitter]]
+* [[Google Plus]]
+* [[Pinterest]]
+
+
+> Next: [[Facebook]]
