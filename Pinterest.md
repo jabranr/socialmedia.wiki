@@ -15,14 +15,44 @@ new Socialmedia.Pinterest();
 ## API
 `socialmedia` exposes following API for Pinterest platform:
 
-<a href="#pinit" name="pinit">#</a>pin.**Pinit(options[, link, image, description])**
-<!-- **Pin a link to Pinterest boards** -->
+<a href="#pinit" name="pinit">#</a> pintrest.**Pinit(Object options)**
 ``` javascript
-pin.Pinit({
-	String link,
-	String image,
-	String description
-});
+/**
+ * Pin a link to Pinterest boards
+ *
+ * @param Object options
+ * @return Void
+ */
+
+pinterest.Pinit({...});
+```
+
+The `options` object is made of following parameters:
+``` javascript
+
+/**
+ * Absolute URL to Pin
+ *
+ * @type: String
+ * @default: Current URL
+ */
+link: ''
+
+/**
+ * Absolute URL to an image for the Pin
+ *
+ * @type: String
+ * @default: Open Graph image URL
+ */
+image: ''
+
+/**
+ * Description to add to the Pin
+ *
+ * @type: String
+ * @default: NULL
+ */
+description: ''
 ```
 
 ## References:
