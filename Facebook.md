@@ -1,4 +1,4 @@
-> [[API Reference]] ▸ **Facebook**
+> [[Wiki]] ▸ [[API Reference]] ▸ **Facebook**
 
 ## Setup
 
