@@ -8,7 +8,8 @@
 ### Setup
 Fork the repository and change directory.
 ```shell
-cd socialmedia
+git clone https://github.com/jabranr/socialmedia.git
+cd path/to/socialmedia
 ```
 Create a new branch from `Master` branch:
 ```shell
@@ -31,7 +32,7 @@ Run and confirm test results with following methods:
 **Using Browser:**
 If you have PHP installed then fire up a local server as following:
 ``` shell
-cd socialmedia
+cd path/to/socialmedia
 php -S localhost:8000
 ```
 Open `http://localhost:8000/test/index.html` in a browser
@@ -40,7 +41,7 @@ See tests pass or fail and action accordingly
 **Using Terminal:**
 Run following to test in terminal:
 ``` shell
-cd socialmedia
+cd path/to/socialmedia
 mocha-phantomjs test/test.js
 ```
 Once happy with changes, commit them as following:
