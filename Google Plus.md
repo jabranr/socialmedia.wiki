@@ -1,4 +1,4 @@
-> [[Wiki]] ▸ [[API Reference]] ▸ **Google Plus**
+> [[Home]] ▸ [[API Reference]] ▸ **Google Plus**
 
 ## Setup
 

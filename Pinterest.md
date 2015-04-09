@@ -1,4 +1,4 @@
-> [[Wiki]] ▸ [[API Reference]] ▸ **Pinterest**
+> [[Home]] ▸ [[API Reference]] ▸ **Pinterest**
 
 ## Setup
 

@@ -1,4 +1,4 @@
-> [[Wiki]] ▸ [[API Reference]] ▸ **Twitter**
+> [[Home]] ▸ [[API Reference]] ▸ **Twitter**
 
 ## Setup
 
