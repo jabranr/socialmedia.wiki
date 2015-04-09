@@ -15,12 +15,36 @@ new Socialmedia.GooglePlus();
 ## API
 `socialmedia` exposes following API for Google Plus platform:
 
-**Share to Google+**
+<a href="#share" name="share">#</a> gplus.**Share**({...})
 ``` javascript
-gplus.Share({
-	String link,
-	String lang
-});
+/**
+ * Share a link to Google+
+ *
+ * @param Object options
+ * @return Void
+ */
+
+gplus.Share(Object options);
+```
+
+The `options` object accepts following parameters:
+``` javascript
+
+/**
+ * Absolute URL to share
+ *
+ * @type: String
+ * @default: Current URL
+ */
+link: ''
+
+/**
+ * Language for the share dialog UI
+ *
+ * @type: ISO String
+ * @default: en
+ */
+lang: 'en'
 ```
 
 ## References:

@@ -27,7 +27,7 @@ new Socialmedia.Pinterest();
 pinterest.Pinit(Object options);
 ```
 
-The `options` object is made of following parameters:
+The `options` object accepts following parameters:
 ``` javascript
 
 /**
