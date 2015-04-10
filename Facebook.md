@@ -171,90 +171,330 @@ facebook.AddToPage();
 
 facebook.Invite(Object options);
 ```
-
-String title,
-String message,
-Array to,
-Array exclude_ids,
-Int max_recipients,
-Object data,
-Function callback
-
-
-**Pay with Facebook.**
+The `options` object accepts following parameters:
 ``` javascript
-facebook.Pay({
-	String product, // Absolute URL
-	Function callback
-});
+/**
+ * Title of invite dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+title: ''
 
-// callback response contains successful transaction data
+/**
+ * Message for invite dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+message: ''
+
+/**
+ * Facebook user IDs to send a request
+ *
+ * @type: Array
+ * @default: NULL
+ */
+to: []
+
+/**
+ * Facebook user IDs to exclude
+ * from friend list in invite dialog
+ *
+ * @type: Array
+ * @default: NULL
+ */
+exclude_ids: []
+
+/**
+ * Number of maximum recipients to select
+ * from friend list in invite dialog
+ *
+ * @type: Integer
+ * @default: NULL
+ */
+max_recipients: 0
+
+/**
+ * Custom data to send within invite request
+ *
+ * @type: Object
+ * @default: NULL
+ */
+data: {}
+
+/**
+ * Callback function with Graph API
+ * response object
+ *
+ * @type: Function
+ * @default: NULL
+ * @return: Graph API response Object
+ */
+callback: function(response) {}
 ```
 
-**Send a link.**
+<a href="#pay" name="pay">#</a> facebook.**Pay**({...})
 ``` javascript
-facebook.Send({
-	String link // Absolute URL
-});
+/**
+ * Pay with Facebook payment system
+ *
+ * @param Object options
+ * @return Void
+ */
+
+facebook.Pay(Object options);
 ```
 
-**Share a link to Facebook Timeline.**
-
-Available since v2.0
+The `options` object accepts following parameters:
 ``` javascript
-facebook.Share({
-	String href, // Absolute URL
-	Function callback
-});
+/**
+ * Absolute URL of a product
+ *
+ * @type: String
+ * @default: NULL
+ */
+product: ''
 
-// onSuccess response contains successful request data
-// onFail response contains failed request data
+/**
+ * Callback function with Graph API
+ * response object
+ *
+ * @type: Function
+ * @default: NULL
+ * @return: Graph API response Object
+ */
+callback: function(response) {}
 ```
 
-**Share an Open Graph API object to Facebook Timeline.**
 
-Available since v2.0
+<a href="#send" name="send">#</a> facebook.**Send**({...})
 ``` javascript
-facebook.ShareOpenGraph({
-	String action_type, // Open Graph API action type e.g. og.likes
-	Object action_properties, // JSON string in key/value pair e.g. { object: 'http://git.io/socialmedia' }
-	Function callback
-});
+/**
+ * Send a link to Facebook friends
+ *
+ * @param Object options
+ * @return Void
+ */
 
-// onSuccess response contains successful request data
-// onFail response contains failed request data
+facebook.Send(Object options);
 ```
 
-**Share a link to Facebook Timeline. (Using legacy Share dialog)**
-
-Available only with v1.0
+The `options` object accepts following parameters:
 ``` javascript
-facebook.Feed({
-	String name, // Previously title
-	String link, // Absolute URL
-	String picture, // Absolute URL (Previously image)
-	String caption,
-	String description,
-	Function callback
-});
-
-// onSuccess response contains successful request data
-// onFail response contains failed request data
+/**
+ * Absolute URL to share
+ *
+ * @type: String
+ * @default: NULL
+ */
+link: ''
 ```
 
-**Scroll the Facebook Canvas.**
+<a href="#share" name="share">#</a> facebook.**Share**({...})
 ``` javascript
-facebook.scroll({
-	int x, int y
-});
+/**
+ * Share a link to Facebook timeline
+ *
+ * @since Facebook SDK v2.0
+ * @param Object options
+ * @return Void
+ */
+
+facebook.Share(Object options);
 ```
 
-**Set Facebook Canvas size. Default size 810x800.**
+The `options` object accepts following parameters:
 ``` javascript
-facebook.setSize({
-	int width,
-	int height
-});
+/**
+ * Absolute URL to share
+ *
+ * @type: String
+ * @default: NULL
+ */
+href: ''
+
+/**
+ * Callback function with
+ * Graph API response object
+ *
+ * @type: Function
+ * @default: NULL
+ * @return: Graph API response Object
+ */
+callback: function(response) {}
+```
+
+<a href="#share-og" name="share-og">#</a> facebook.**ShareOpenGraph**({...})
+``` javascript
+/**
+ * Share a Graph API Object to Facebook timeline
+ *
+ * @since Facebook SDK v2.0
+ * @param Object options
+ * @return Void
+ */
+
+facebook.ShareOpenGraph(Object options);
+```
+
+The `options` object accepts following parameters:
+``` javascript
+/**
+ * Open Graph API action type
+ *
+ * @type: String
+ * @default: NULL
+ * @example: 'og.likes'
+ */
+action_type: ''
+
+/**
+ * Open Graph API action properties
+ * in JSON key/value format
+ *
+ * @type: Object
+ * @default: NULL
+ * @example: {object: 'https://twitter.com/socialmedia_js'}
+ */
+action_properties: {}
+
+/**
+ * Callback function with
+ * Graph API response object
+ *
+ * @type: Function
+ * @default: NULL
+ * @return: Graph API response Object
+ */
+callback: function(response) {}
+```
+<a href="#feed" name="feed">#</a> facebook.**Feed**({...})
+``` javascript
+/**
+ * Share a link to Facebook timeline
+ *
+ * @deprecated Facebook SDK v2.0
+ * @param Object options
+ * @return Void
+ */
+
+facebook.Feed(Object options);
+```
+
+The `options` object accepts following parameters:
+``` javascript
+/**
+ * Title of the share dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+name: ''
+
+/**
+ * Absolute URL to share
+ *
+ * @type: String
+ * @default: NULL
+ */
+link: ''
+
+/**
+ * Absolute URL to an image
+ * to be dislayed in share dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+picture: ''
+
+/**
+ * Caption to be dislayed in share dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+caption: ''
+
+/**
+ * Description to be dislayed in share dialog
+ *
+ * @type: String
+ * @default: NULL
+ */
+description: ''
+
+/**
+ * Callback function with
+ * Graph API response object
+ *
+ * @type: Function
+ * @default: NULL
+ * @return: Graph API response Object
+ */
+callback: function(response) {}
+```
+<a href="#scroll-canvas" name="scroll-canvas">#</a> facebook.**scroll**({...})
+``` javascript
+/**
+ * Scroll a Facebook Canvas
+ *
+ * @param Object options
+ * @return Void
+ */
+
+facebook.scroll(Object options);
+```
+
+The `options` object accepts following parameters:
+``` javascript
+/**
+ * Horizontal position to scroll to
+ *
+ * @type: Integer
+ * @default: NULL
+ */
+x: 0
+
+/**
+ * Vertical position to scroll to
+ *
+ * @type: Integer
+ * @default: NULL
+ */
+y: 0
+```
+
+<a href="#set-canvas-size" name="set-canvas-size">#</a> facebook.**setSize**({...})
+``` javascript
+/**
+ * Set a default size for Facebook Canvas
+ *
+ * @param Object options
+ * @return Void
+ */
+
+facebook.setSize(Object options);
+```
+
+The `options` object accepts following parameters:
+``` javascript
+/**
+ * Width of the Facebook Canvas
+ *
+ * @type: Integer
+ * @default: NULL
+ */
+width: 0
+
+/**
+ * Height of the Facebook Canvas
+ *
+ * @type: Integer
+ * @default: NULL
+ */
+height: 0
 ```
 
 ## References:
