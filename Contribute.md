@@ -3,9 +3,10 @@
 `socialmedia` is built with [CoffeeScript](http://coffeescript.org) and uses [Grunt](http://gruntjs.com) based workflow. Use following guidelines to setup a workflow and contribute.
 
 ### Prerequisites
-* [Node](http://nodejs.org)
-* [Grunt](http://gruntjs.com)
-* [Git](http://git-scm.com)
+* [CoffeeScript (http://coffeescript.org)](http://coffeescript.org)
+* [Node (http://nodejs.org)](http://nodejs.org)
+* [Grunt (http://gruntjs.com)](http://gruntjs.com)
+* [Git (http://git-scm.com)](http://git-scm.com)
 
 ### Setup
 Fork the repository and change directory.
