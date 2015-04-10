@@ -50,3 +50,5 @@ lang: 'en'
 1. [Google+ JavaScript SDK](https://developers.google.com/+/web/share/)
 
 > Next: [[Pinterest]]
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Google-Plus)](https://github.com/igrigorik/ga-beacon)

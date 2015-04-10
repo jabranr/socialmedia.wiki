@@ -61,3 +61,5 @@ Create a new pull request
 Wait for a review and your changes to be merged :+1:
 
 > [How and why it was built – Case Study](#)
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Contribute)](https://github.com/igrigorik/ga-beacon)
