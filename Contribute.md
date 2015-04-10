@@ -50,7 +50,7 @@ mocha-phantomjs test/test.js
 ```
 See tests pass or fail and action accordingly
 
-### Committing changes
+### Commit changes
 Once happy with changes, commit them as following:
 ``` shell
 git status
