@@ -1,4 +1,4 @@
-> [[Home]] ▸ **Setup** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Setup)](https://github.com/igrigorik/ga-beacon)
+> [[Home]] ▸ **Setup**
 
 Making the `socialmedia` setup most convenient is one of the core part of it's development. It is quick and straight forward to setup and running `socialmedia` in a project.
 ### Add `socialmedia` to a web project
@@ -28,5 +28,11 @@ Making the `socialmedia` setup most convenient is one of the core part of it's d
 	pinterest = new Socialmedia.Pinterest();
 </script>
 ```
-<small>\* Facebook setup requires [Facebook APP](https://developers.facebook.com) ID.</small>
+<small>
+* \* Facebook setup requires [Facebook APP](https://developers.facebook.com) ID.
+* [Further reading & Example](http://jabran.me/projects/socialmedia-js/)
+</small>
+
 > Next: [[API Reference]]
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Setup)](https://github.com/igrigorik/ga-beacon)

@@ -1,4 +1,4 @@
-> [[Home]] ▸ [[API Reference]] ▸ **Facebook** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Facebook)](https://github.com/igrigorik/ga-beacon)
+> [[Home]] ▸ [[API Reference]] ▸ **Facebook**
 
 ## Setup
 
@@ -503,3 +503,5 @@ height: 0
 3. [Facebook SDK FB.ui](https://developers.facebook.com/docs/javascript/reference/FB.ui/)
 
 > Next: [[Twitter]]
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Facebook)](https://github.com/igrigorik/ga-beacon)

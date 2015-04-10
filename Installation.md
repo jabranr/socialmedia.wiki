@@ -1,4 +1,4 @@
-> [[Home]] ▸ **Installation** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Installation)](https://github.com/igrigorik/ga-beacon)
+> [[Home]] ▸ **Installation**
 
 There are various ways to download/install `socialmedia` to use in a project.
 
@@ -45,4 +45,7 @@ Or include a specific version such as:
 	type="text/javascript">
 </script>
 ```
+
 > Next: [[Setup]]
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Installation)](https://github.com/igrigorik/ga-beacon)

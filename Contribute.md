@@ -1,4 +1,4 @@
-> [[Home]] ▸ **Contribute** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Contribute)](https://github.com/igrigorik/ga-beacon)
+> [[Home]] ▸ **Contribute**
 
 `socialmedia` is built with [CoffeeScript](http://coffeescript.org) and uses [Grunt](http://gruntjs.com) based workflow. Use following guidelines to setup a workflow and contribute.
 
@@ -62,4 +62,6 @@ Create a new pull request
 
 Wait for a review and your changes to be merged :+1:
 
-> [How and why it was built – Case Study](#)
+> [Further reading & Example](http://jabran.me/projects/socialmedia-js/)
+
+[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Contribute)](https://github.com/igrigorik/ga-beacon)
