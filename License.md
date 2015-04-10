@@ -1,3 +1,5 @@
+> [[Home]] ▸ **License**
+
 MIT License
 
 Copyright (c) 2014-2015 Jabran Rafique

@@ -1,4 +1,4 @@
-> [[Home]] ▸ [[API Reference]] ▸ **Twitter**
+> [[Home]] ▸ [[API Reference]] ▸ **Twitter** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Twitter)](https://github.com/igrigorik/ga-beacon)
 
 ## Setup
 
@@ -173,5 +173,3 @@ tweet: ''
 1. [Twitter JavaScript SDK](https://about.twitter.com/resources/buttons)
 
 > Next: [[Google Plus]]
-
-[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Twitter)](https://github.com/igrigorik/ga-beacon)

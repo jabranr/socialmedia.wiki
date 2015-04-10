@@ -1,3 +1,5 @@
+> [[Home]] ▸ **Setup** [![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Setup)](https://github.com/igrigorik/ga-beacon)
+
 Making the `socialmedia` setup most convenient is one of the core part of it's development. It is quick and straight forward to setup and running `socialmedia` in a project.
 ### Add `socialmedia` to a web project
 ```html
@@ -28,5 +30,3 @@ Making the `socialmedia` setup most convenient is one of the core part of it's d
 ```
 <small>\* Facebook setup requires [Facebook APP](https://developers.facebook.com) ID.</small>
 > Next: [[API Reference]]
-
-[![Analytics](https://ga-beacon.appspot.com/UA-50688851-1/socialmedia/wiki/Setup)](https://github.com/igrigorik/ga-beacon)
