@@ -26,6 +26,30 @@ The `settings` object is made of following parameters:
 appid: '0123456789'
 ```
 
+**Setup Parse**
+
+You must provide Parse app ID and Key to enable support for Parse. Create a Parse app at [https://www.parse.com/apps](https://www.parse.com/apps) and get app ID and Key to use.
+
+```javascript
+/**
+ * Parse App ID
+ *
+ * @type: String
+ * @default: NULL
+ * @throws: Error if Parse App Key is missing
+ */
+parseId: 'abc123456789xyz'
+
+/**
+ * Parse App Key
+ *
+ * @type: String
+ * @default: NULL
+ * @throws: Error if Parse App ID is missing
+ */
+parseKey: 'abc123456789xyz'
+```
+
 **Optional parameters**
 ```javascript
 /**
@@ -40,7 +64,8 @@ status: false
 /**
  * Enable/disable XFBML
  * XFBML parses & renders Facebook elements in app
- *
+ * This option will always be FALSE when using Parse.
+ *  
  * @type: Boolean
  * @default: true
  */
@@ -68,7 +93,7 @@ requests: false
  * @type: String
  * @default: Latest
  */
-version: 'v2.2'
+version: 'v2.4'
 
 /**
  * Enable/disable debug mode with uncompressed version
@@ -80,6 +105,7 @@ debug: false
 
 /**
  * Facebook Canvas autogrow on content update
+ * This option will always be FALSE when using Parse.
  *
  * @type: Boolean
  * @default: true
