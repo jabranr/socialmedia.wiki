@@ -21,7 +21,7 @@ The `settings` object is made of following parameters:
  *
  * @type: String|Numeric String
  * @default: NULL
- * @throws: Error
+ * @throws: TypeError
  */
 appid: '0123456789'
 ```
@@ -52,6 +52,15 @@ parseKey: 'abc123456789xyz'
 
 **Optional parameters**
 ```javascript
+/**
+ * Load SDK with different locale
+ *
+ * @type: String
+ * @throws: TypeError if not a string
+ * @default: 'en_US'
+ */
+locale: 'ur_PK'
+
 /**
  * Enable/disable SDK to check
  * user login status itself
